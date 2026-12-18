@@ -1,15 +1,9 @@
-/** Libellé de l'auteur d'une excuse dans une carte de la liste. */
+/** Affiche le pseudo de l'auteur ou Anonyme. */
 export function formatAuteur(auteur: string | null): string {
-  if (auteur === null) {
-    return "Anonyme";
-  }
-  return auteur;
+  return auteur ?? "Anonyme";
 }
 
-/** Libellé de l'auteur d'une excuse dans le résultat d'un tirage. */
+/** Libellé de l'auteur dans le résultat d'un tirage. */
 export function formatPseudo(auteur: string | null): string {
-  if (auteur === null) {
-    return "Anonyme";
-  }
-  return auteur;
+  return formatAuteur(auteur);
 }
