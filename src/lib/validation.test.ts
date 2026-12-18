@@ -13,7 +13,7 @@ describe("validateExcuse", () => {
 
     it("refuse un texte trop court", () => {
         const result = validateExcuse({
-            texte: "Tropcourt",
+            texte: "Trop court",
             categorie: "PROD",
         }); // ou "Abc" (< 10 caractères)
         expect(result).toMatchObject({ ok: false });
